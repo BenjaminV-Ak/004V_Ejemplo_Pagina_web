@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Música | Michael Jackson</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#000,#1a1a1a);
+      color:white;
+    }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      background: radial-gradient(circle at center, #111 0%, #000 100%);
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    p{
+      max-width:600px;
+      opacity:0.8;
+    }
+
+    .buttons{
+      margin-top:25px;
+      display:flex;
+      gap:15px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    button{
+      padding:14px 25px;
+      border:none;
+      border-radius:30px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .spotify{
+      background:#1DB954;
+      color:white;
+    }
+
+    .spotify:hover{
+      background:#17a74a;
+      transform:scale(1.05);
+    }
+
+    .archive{
+      background:#333;
+      color:white;
+    }
+
+    .archive:hover{
+      background:#555;
+      transform:scale(1.05);
+    }
+
+    .player{
+      margin-top:40px;
+      width:90%;
+      max-width:800px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <h1>Michael Jackson</h1>
+    <p>Explora la música del Rey del Pop y descubre sus mayores éxitos.</p>
+
+    <div class="buttons">
+
+      <!-- BOTÓN SPOTIFY -->
+      <a href="https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm" target="_blank">
+        <button class="spotify">🎧 Escuchar en Spotify</button>
+      </a>
+
+      <!-- BOTÓN ARCHIVE -->
+      <a href="https://archive.org/details/audio" target="_blank">
+        <button class="archive">📚 Biblioteca libre</button>
+      </a>
+
+    </div>
+
+    <!-- PLAYER SPOTIFY -->
+    <div class="player">
+      <iframe style="border-radius:12px" 
+        src="https://open.spotify.com/embed/artist/3fMbdgg4jU18AjLCKBhRSm" 
+        width="100%" height="352" frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+
+  </section>
+
+</body>
+</html>
